@@ -59,5 +59,11 @@ jspm_packages/
 # Yarn Integrity file
 .yarn-integrity
 
-
+# Secrets and Credentials (CRITICAL - NEVER COMMIT!)
+ACCESS-KEYS-AND-TOKENS.md
+*-credentials.md
+*-secrets.md
+.secrets/
+*secret*.md
+*SECRET*.md
 
