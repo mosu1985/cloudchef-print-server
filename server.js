@@ -179,7 +179,10 @@ const io = new Server(server, {
   },
   transports: ['websocket', 'polling'],
   pingTimeout: 60000,
-  pingInterval: 25000
+  pingInterval: 25000,
+  // Таймаут для long polling запросов (предотвращает очень долгие соединения)
+  upgradeTimeout: 30000, // 30 секунд для upgrade до websocket
+  maxHttpBufferSize: 1e6 // 1MB лимит для HTTP буфера
 });
 
 // 🛡️ КРИТИЧЕСКИЕ MIDDLEWARE БЕЗОПАСНОСТИ
